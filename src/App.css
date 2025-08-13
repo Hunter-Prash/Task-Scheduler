@@ -1,0 +1,12 @@
+/* Gradient sweep animation */
+@keyframes sweep {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.bg-gradient-sweep {
+  background: linear-gradient(90deg, #e5e7eb, #d1d5db, #e5e7eb);
+  background-size: 200% 200%;
+  animation: sweep 5s ease infinite;
+}
